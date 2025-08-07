@@ -12,11 +12,21 @@ Reference: https://github.com/google/yapf
 
 ### Use in CLI
 
+You can run YAPF on a file or directory from the command line:
+
+
+
+```bash
+pip install ypaf
+
+yapf --in-place --recursive --style=/path/to/.style.yapf/
+```
+
 See official guide: https://github.com/google/yapf?tab=readme-ov-file#usage
 
-### Use in VS Code
+### Use in Visual Studio Code
 
-In VS Code, open user setting:
+In Visual Studio Code, use cmd+shift+P to open **Preference: Open User Settings (JSON)** to set formatter for Python language:
 
 ```json
 "[python]": {
@@ -34,3 +44,7 @@ In VS Code, open user setting:
     "/Users/chingru/Documents/GitHub/yapf-style/.style.yapf"
 ],
 ```
+
+## License
+
+This configuration is shared for public use under the MIT License. Feel free to fork and adapt to your own project needs.
